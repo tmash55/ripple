@@ -46,5 +46,14 @@ Originally built as a single static `index.html` (see git history) on a design l
 - The homepage describes only what exists. The print-at-home sheet is gone (it made cards with no code). The fifty-state gallery and the card fan are kept as artwork, worded as where a ripple could travel; nothing claims a card exists in a state.
 - `app/review/` — the story review queue (password-protected, not indexed). Stories stay hidden from the public until someone approves them here. Also shows scans, stories, shares, longest chain and places reached.
 
+## Make a Ripple (self-made cards)
+
+- `/make` — pick a place (state or country, optional town), art (general Ripple design, or the place's watercolor where one exists), an approved message or "Surprise me", and 1–24 cards. No account.
+- `make_ripples()` mints one permanent code per card **before** anything prints, and gives each card the next running number (GENESIS is #1–#50, so self-made cards start at #51). The number is only a label; the QR and link always use the random code.
+- `/make/{batch id}` — the print sheet: fold-over (2 per page, 3.5 × 5 in folded) or flat (4 per page), color or low ink, US Letter or A4. The batch id is a random UUID kept in the maker's browser (`lib/made.ts`), listed under "Cards you've made" on `/make`.
+- Places: `data/places.json` (`scripts/generate-places.mjs`) — US states as `us-ia`, countries as ISO codes (`fr`). Slugs are permanent.
+- Messages: `public.card_messages`. Only `approved` lines can be printed; GENESIS #1 starts approved, the other 49 start as drafts until Jenna signs off.
+- Schema: `supabase/migrations/20261207000000_make_your_own.sql` + the generated seed (`scripts/generate-make-seed.mjs`). **Not yet applied.** It also stops the public role from reading the tables directly (the site only uses functions).
+
 Before printing, set the real domain (see `.env.example`): `NEXT_PUBLIC_SITE_URL=https://your-domain`.
 Until then every sheet is stamped "placeholder domain — do not print".

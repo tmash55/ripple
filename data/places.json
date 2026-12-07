@@ -1,0 +1,2105 @@
+{
+  "_warning": "Slugs are stored on printed cards. Never remove or rename one; only add.",
+  "places": [
+    {
+      "slug": "us-al",
+      "name": "Alabama",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-alabama.jpg"
+    },
+    {
+      "slug": "us-ak",
+      "name": "Alaska",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-alaska.jpg"
+    },
+    {
+      "slug": "us-az",
+      "name": "Arizona",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-arizona.jpg"
+    },
+    {
+      "slug": "us-ar",
+      "name": "Arkansas",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-arkansas.jpg"
+    },
+    {
+      "slug": "us-ca",
+      "name": "California",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-california.jpg"
+    },
+    {
+      "slug": "us-co",
+      "name": "Colorado",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-colorado.jpg"
+    },
+    {
+      "slug": "us-ct",
+      "name": "Connecticut",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-connecticut.jpg"
+    },
+    {
+      "slug": "us-de",
+      "name": "Delaware",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-delaware.jpg"
+    },
+    {
+      "slug": "us-dc",
+      "name": "Washington, D.C.",
+      "kind": "us-state",
+      "country": "US",
+      "art": null
+    },
+    {
+      "slug": "us-fl",
+      "name": "Florida",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-florida.jpg"
+    },
+    {
+      "slug": "us-ga",
+      "name": "Georgia",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-georgia.jpg"
+    },
+    {
+      "slug": "us-hi",
+      "name": "Hawaii",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-hawaii.jpg"
+    },
+    {
+      "slug": "us-id",
+      "name": "Idaho",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-idaho.jpg"
+    },
+    {
+      "slug": "us-il",
+      "name": "Illinois",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-illinois.jpg"
+    },
+    {
+      "slug": "us-in",
+      "name": "Indiana",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-indiana.jpg"
+    },
+    {
+      "slug": "us-ia",
+      "name": "Iowa",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-iowa.jpg"
+    },
+    {
+      "slug": "us-ks",
+      "name": "Kansas",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-kansas.jpg"
+    },
+    {
+      "slug": "us-ky",
+      "name": "Kentucky",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-kentucky.jpg"
+    },
+    {
+      "slug": "us-la",
+      "name": "Louisiana",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-louisiana.jpg"
+    },
+    {
+      "slug": "us-me",
+      "name": "Maine",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-maine.jpg"
+    },
+    {
+      "slug": "us-md",
+      "name": "Maryland",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-maryland.jpg"
+    },
+    {
+      "slug": "us-ma",
+      "name": "Massachusetts",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-massachusetts.jpg"
+    },
+    {
+      "slug": "us-mi",
+      "name": "Michigan",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-michigan.jpg"
+    },
+    {
+      "slug": "us-mn",
+      "name": "Minnesota",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-minnesota.jpg"
+    },
+    {
+      "slug": "us-ms",
+      "name": "Mississippi",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-mississippi.jpg"
+    },
+    {
+      "slug": "us-mo",
+      "name": "Missouri",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-missouri.jpg"
+    },
+    {
+      "slug": "us-mt",
+      "name": "Montana",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-montana.jpg"
+    },
+    {
+      "slug": "us-ne",
+      "name": "Nebraska",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-nebraska.jpg"
+    },
+    {
+      "slug": "us-nv",
+      "name": "Nevada",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-nevada.jpg"
+    },
+    {
+      "slug": "us-nh",
+      "name": "New Hampshire",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-newhampshire.jpg"
+    },
+    {
+      "slug": "us-nj",
+      "name": "New Jersey",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-newjersey.jpg"
+    },
+    {
+      "slug": "us-nm",
+      "name": "New Mexico",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-newmexico.jpg"
+    },
+    {
+      "slug": "us-ny",
+      "name": "New York",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-newyork.jpg"
+    },
+    {
+      "slug": "us-nc",
+      "name": "North Carolina",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-northcarolina.jpg"
+    },
+    {
+      "slug": "us-nd",
+      "name": "North Dakota",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-northdakota.jpg"
+    },
+    {
+      "slug": "us-oh",
+      "name": "Ohio",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-ohio.jpg"
+    },
+    {
+      "slug": "us-ok",
+      "name": "Oklahoma",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-oklahoma.jpg"
+    },
+    {
+      "slug": "us-or",
+      "name": "Oregon",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-oregon.jpg"
+    },
+    {
+      "slug": "us-pa",
+      "name": "Pennsylvania",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-pennsylvania.jpg"
+    },
+    {
+      "slug": "us-ri",
+      "name": "Rhode Island",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-rhodeisland.jpg"
+    },
+    {
+      "slug": "us-sc",
+      "name": "South Carolina",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-southcarolina.jpg"
+    },
+    {
+      "slug": "us-sd",
+      "name": "South Dakota",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-southdakota.jpg"
+    },
+    {
+      "slug": "us-tn",
+      "name": "Tennessee",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-tennessee.jpg"
+    },
+    {
+      "slug": "us-tx",
+      "name": "Texas",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-texas.jpg"
+    },
+    {
+      "slug": "us-ut",
+      "name": "Utah",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-utah.jpg"
+    },
+    {
+      "slug": "us-vt",
+      "name": "Vermont",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-vermont.jpg"
+    },
+    {
+      "slug": "us-va",
+      "name": "Virginia",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-virginia.jpg"
+    },
+    {
+      "slug": "us-wa",
+      "name": "Washington",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-washington.jpg"
+    },
+    {
+      "slug": "us-wv",
+      "name": "West Virginia",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-westvirginia.jpg"
+    },
+    {
+      "slug": "us-wi",
+      "name": "Wisconsin",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-wisconsin.jpg"
+    },
+    {
+      "slug": "us-wy",
+      "name": "Wyoming",
+      "kind": "us-state",
+      "country": "US",
+      "art": "/assets/state-wyoming.jpg"
+    },
+    {
+      "slug": "af",
+      "name": "Afghanistan",
+      "kind": "country",
+      "country": "AF",
+      "art": null
+    },
+    {
+      "slug": "ax",
+      "name": "Åland Islands",
+      "kind": "country",
+      "country": "AX",
+      "art": null
+    },
+    {
+      "slug": "al",
+      "name": "Albania",
+      "kind": "country",
+      "country": "AL",
+      "art": null
+    },
+    {
+      "slug": "dz",
+      "name": "Algeria",
+      "kind": "country",
+      "country": "DZ",
+      "art": null
+    },
+    {
+      "slug": "as",
+      "name": "American Samoa",
+      "kind": "country",
+      "country": "AS",
+      "art": null
+    },
+    {
+      "slug": "ad",
+      "name": "Andorra",
+      "kind": "country",
+      "country": "AD",
+      "art": null
+    },
+    {
+      "slug": "ao",
+      "name": "Angola",
+      "kind": "country",
+      "country": "AO",
+      "art": null
+    },
+    {
+      "slug": "ai",
+      "name": "Anguilla",
+      "kind": "country",
+      "country": "AI",
+      "art": null
+    },
+    {
+      "slug": "aq",
+      "name": "Antarctica",
+      "kind": "country",
+      "country": "AQ",
+      "art": null
+    },
+    {
+      "slug": "ag",
+      "name": "Antigua & Barbuda",
+      "kind": "country",
+      "country": "AG",
+      "art": null
+    },
+    {
+      "slug": "ar",
+      "name": "Argentina",
+      "kind": "country",
+      "country": "AR",
+      "art": null
+    },
+    {
+      "slug": "am",
+      "name": "Armenia",
+      "kind": "country",
+      "country": "AM",
+      "art": null
+    },
+    {
+      "slug": "aw",
+      "name": "Aruba",
+      "kind": "country",
+      "country": "AW",
+      "art": null
+    },
+    {
+      "slug": "au",
+      "name": "Australia",
+      "kind": "country",
+      "country": "AU",
+      "art": null
+    },
+    {
+      "slug": "at",
+      "name": "Austria",
+      "kind": "country",
+      "country": "AT",
+      "art": null
+    },
+    {
+      "slug": "az",
+      "name": "Azerbaijan",
+      "kind": "country",
+      "country": "AZ",
+      "art": null
+    },
+    {
+      "slug": "bs",
+      "name": "Bahamas",
+      "kind": "country",
+      "country": "BS",
+      "art": null
+    },
+    {
+      "slug": "bh",
+      "name": "Bahrain",
+      "kind": "country",
+      "country": "BH",
+      "art": null
+    },
+    {
+      "slug": "bd",
+      "name": "Bangladesh",
+      "kind": "country",
+      "country": "BD",
+      "art": null
+    },
+    {
+      "slug": "bb",
+      "name": "Barbados",
+      "kind": "country",
+      "country": "BB",
+      "art": null
+    },
+    {
+      "slug": "by",
+      "name": "Belarus",
+      "kind": "country",
+      "country": "BY",
+      "art": null
+    },
+    {
+      "slug": "be",
+      "name": "Belgium",
+      "kind": "country",
+      "country": "BE",
+      "art": null
+    },
+    {
+      "slug": "bz",
+      "name": "Belize",
+      "kind": "country",
+      "country": "BZ",
+      "art": null
+    },
+    {
+      "slug": "bj",
+      "name": "Benin",
+      "kind": "country",
+      "country": "BJ",
+      "art": null
+    },
+    {
+      "slug": "bm",
+      "name": "Bermuda",
+      "kind": "country",
+      "country": "BM",
+      "art": null
+    },
+    {
+      "slug": "bt",
+      "name": "Bhutan",
+      "kind": "country",
+      "country": "BT",
+      "art": null
+    },
+    {
+      "slug": "bo",
+      "name": "Bolivia",
+      "kind": "country",
+      "country": "BO",
+      "art": null
+    },
+    {
+      "slug": "ba",
+      "name": "Bosnia & Herzegovina",
+      "kind": "country",
+      "country": "BA",
+      "art": null
+    },
+    {
+      "slug": "bw",
+      "name": "Botswana",
+      "kind": "country",
+      "country": "BW",
+      "art": null
+    },
+    {
+      "slug": "bv",
+      "name": "Bouvet Island",
+      "kind": "country",
+      "country": "BV",
+      "art": null
+    },
+    {
+      "slug": "br",
+      "name": "Brazil",
+      "kind": "country",
+      "country": "BR",
+      "art": null
+    },
+    {
+      "slug": "io",
+      "name": "British Indian Ocean Territory",
+      "kind": "country",
+      "country": "IO",
+      "art": null
+    },
+    {
+      "slug": "vg",
+      "name": "British Virgin Islands",
+      "kind": "country",
+      "country": "VG",
+      "art": null
+    },
+    {
+      "slug": "bn",
+      "name": "Brunei",
+      "kind": "country",
+      "country": "BN",
+      "art": null
+    },
+    {
+      "slug": "bg",
+      "name": "Bulgaria",
+      "kind": "country",
+      "country": "BG",
+      "art": null
+    },
+    {
+      "slug": "bf",
+      "name": "Burkina Faso",
+      "kind": "country",
+      "country": "BF",
+      "art": null
+    },
+    {
+      "slug": "bi",
+      "name": "Burundi",
+      "kind": "country",
+      "country": "BI",
+      "art": null
+    },
+    {
+      "slug": "kh",
+      "name": "Cambodia",
+      "kind": "country",
+      "country": "KH",
+      "art": null
+    },
+    {
+      "slug": "cm",
+      "name": "Cameroon",
+      "kind": "country",
+      "country": "CM",
+      "art": null
+    },
+    {
+      "slug": "ca",
+      "name": "Canada",
+      "kind": "country",
+      "country": "CA",
+      "art": null
+    },
+    {
+      "slug": "cv",
+      "name": "Cape Verde",
+      "kind": "country",
+      "country": "CV",
+      "art": null
+    },
+    {
+      "slug": "bq",
+      "name": "Caribbean Netherlands",
+      "kind": "country",
+      "country": "BQ",
+      "art": null
+    },
+    {
+      "slug": "ky",
+      "name": "Cayman Islands",
+      "kind": "country",
+      "country": "KY",
+      "art": null
+    },
+    {
+      "slug": "cf",
+      "name": "Central African Republic",
+      "kind": "country",
+      "country": "CF",
+      "art": null
+    },
+    {
+      "slug": "td",
+      "name": "Chad",
+      "kind": "country",
+      "country": "TD",
+      "art": null
+    },
+    {
+      "slug": "cl",
+      "name": "Chile",
+      "kind": "country",
+      "country": "CL",
+      "art": null
+    },
+    {
+      "slug": "cn",
+      "name": "China",
+      "kind": "country",
+      "country": "CN",
+      "art": null
+    },
+    {
+      "slug": "cx",
+      "name": "Christmas Island",
+      "kind": "country",
+      "country": "CX",
+      "art": null
+    },
+    {
+      "slug": "cc",
+      "name": "Cocos (Keeling) Islands",
+      "kind": "country",
+      "country": "CC",
+      "art": null
+    },
+    {
+      "slug": "co",
+      "name": "Colombia",
+      "kind": "country",
+      "country": "CO",
+      "art": null
+    },
+    {
+      "slug": "km",
+      "name": "Comoros",
+      "kind": "country",
+      "country": "KM",
+      "art": null
+    },
+    {
+      "slug": "cg",
+      "name": "Congo - Brazzaville",
+      "kind": "country",
+      "country": "CG",
+      "art": null
+    },
+    {
+      "slug": "cd",
+      "name": "Congo - Kinshasa",
+      "kind": "country",
+      "country": "CD",
+      "art": null
+    },
+    {
+      "slug": "ck",
+      "name": "Cook Islands",
+      "kind": "country",
+      "country": "CK",
+      "art": null
+    },
+    {
+      "slug": "cr",
+      "name": "Costa Rica",
+      "kind": "country",
+      "country": "CR",
+      "art": null
+    },
+    {
+      "slug": "ci",
+      "name": "Côte d’Ivoire",
+      "kind": "country",
+      "country": "CI",
+      "art": null
+    },
+    {
+      "slug": "hr",
+      "name": "Croatia",
+      "kind": "country",
+      "country": "HR",
+      "art": null
+    },
+    {
+      "slug": "cu",
+      "name": "Cuba",
+      "kind": "country",
+      "country": "CU",
+      "art": null
+    },
+    {
+      "slug": "cw",
+      "name": "Curaçao",
+      "kind": "country",
+      "country": "CW",
+      "art": null
+    },
+    {
+      "slug": "cy",
+      "name": "Cyprus",
+      "kind": "country",
+      "country": "CY",
+      "art": null
+    },
+    {
+      "slug": "cz",
+      "name": "Czechia",
+      "kind": "country",
+      "country": "CZ",
+      "art": null
+    },
+    {
+      "slug": "dk",
+      "name": "Denmark",
+      "kind": "country",
+      "country": "DK",
+      "art": null
+    },
+    {
+      "slug": "dj",
+      "name": "Djibouti",
+      "kind": "country",
+      "country": "DJ",
+      "art": null
+    },
+    {
+      "slug": "dm",
+      "name": "Dominica",
+      "kind": "country",
+      "country": "DM",
+      "art": null
+    },
+    {
+      "slug": "do",
+      "name": "Dominican Republic",
+      "kind": "country",
+      "country": "DO",
+      "art": null
+    },
+    {
+      "slug": "ec",
+      "name": "Ecuador",
+      "kind": "country",
+      "country": "EC",
+      "art": null
+    },
+    {
+      "slug": "eg",
+      "name": "Egypt",
+      "kind": "country",
+      "country": "EG",
+      "art": null
+    },
+    {
+      "slug": "sv",
+      "name": "El Salvador",
+      "kind": "country",
+      "country": "SV",
+      "art": null
+    },
+    {
+      "slug": "gq",
+      "name": "Equatorial Guinea",
+      "kind": "country",
+      "country": "GQ",
+      "art": null
+    },
+    {
+      "slug": "er",
+      "name": "Eritrea",
+      "kind": "country",
+      "country": "ER",
+      "art": null
+    },
+    {
+      "slug": "ee",
+      "name": "Estonia",
+      "kind": "country",
+      "country": "EE",
+      "art": null
+    },
+    {
+      "slug": "sz",
+      "name": "Eswatini",
+      "kind": "country",
+      "country": "SZ",
+      "art": null
+    },
+    {
+      "slug": "et",
+      "name": "Ethiopia",
+      "kind": "country",
+      "country": "ET",
+      "art": null
+    },
+    {
+      "slug": "fk",
+      "name": "Falkland Islands",
+      "kind": "country",
+      "country": "FK",
+      "art": null
+    },
+    {
+      "slug": "fo",
+      "name": "Faroe Islands",
+      "kind": "country",
+      "country": "FO",
+      "art": null
+    },
+    {
+      "slug": "fj",
+      "name": "Fiji",
+      "kind": "country",
+      "country": "FJ",
+      "art": null
+    },
+    {
+      "slug": "fi",
+      "name": "Finland",
+      "kind": "country",
+      "country": "FI",
+      "art": null
+    },
+    {
+      "slug": "fr",
+      "name": "France",
+      "kind": "country",
+      "country": "FR",
+      "art": null
+    },
+    {
+      "slug": "gf",
+      "name": "French Guiana",
+      "kind": "country",
+      "country": "GF",
+      "art": null
+    },
+    {
+      "slug": "pf",
+      "name": "French Polynesia",
+      "kind": "country",
+      "country": "PF",
+      "art": null
+    },
+    {
+      "slug": "tf",
+      "name": "French Southern Territories",
+      "kind": "country",
+      "country": "TF",
+      "art": null
+    },
+    {
+      "slug": "ga",
+      "name": "Gabon",
+      "kind": "country",
+      "country": "GA",
+      "art": null
+    },
+    {
+      "slug": "gm",
+      "name": "Gambia",
+      "kind": "country",
+      "country": "GM",
+      "art": null
+    },
+    {
+      "slug": "ge",
+      "name": "Georgia",
+      "kind": "country",
+      "country": "GE",
+      "art": null
+    },
+    {
+      "slug": "de",
+      "name": "Germany",
+      "kind": "country",
+      "country": "DE",
+      "art": null
+    },
+    {
+      "slug": "gh",
+      "name": "Ghana",
+      "kind": "country",
+      "country": "GH",
+      "art": null
+    },
+    {
+      "slug": "gi",
+      "name": "Gibraltar",
+      "kind": "country",
+      "country": "GI",
+      "art": null
+    },
+    {
+      "slug": "gr",
+      "name": "Greece",
+      "kind": "country",
+      "country": "GR",
+      "art": null
+    },
+    {
+      "slug": "gl",
+      "name": "Greenland",
+      "kind": "country",
+      "country": "GL",
+      "art": null
+    },
+    {
+      "slug": "gd",
+      "name": "Grenada",
+      "kind": "country",
+      "country": "GD",
+      "art": null
+    },
+    {
+      "slug": "gp",
+      "name": "Guadeloupe",
+      "kind": "country",
+      "country": "GP",
+      "art": null
+    },
+    {
+      "slug": "gu",
+      "name": "Guam",
+      "kind": "country",
+      "country": "GU",
+      "art": null
+    },
+    {
+      "slug": "gt",
+      "name": "Guatemala",
+      "kind": "country",
+      "country": "GT",
+      "art": null
+    },
+    {
+      "slug": "gg",
+      "name": "Guernsey",
+      "kind": "country",
+      "country": "GG",
+      "art": null
+    },
+    {
+      "slug": "gn",
+      "name": "Guinea",
+      "kind": "country",
+      "country": "GN",
+      "art": null
+    },
+    {
+      "slug": "gw",
+      "name": "Guinea-Bissau",
+      "kind": "country",
+      "country": "GW",
+      "art": null
+    },
+    {
+      "slug": "gy",
+      "name": "Guyana",
+      "kind": "country",
+      "country": "GY",
+      "art": null
+    },
+    {
+      "slug": "ht",
+      "name": "Haiti",
+      "kind": "country",
+      "country": "HT",
+      "art": null
+    },
+    {
+      "slug": "hm",
+      "name": "Heard & McDonald Islands",
+      "kind": "country",
+      "country": "HM",
+      "art": null
+    },
+    {
+      "slug": "hn",
+      "name": "Honduras",
+      "kind": "country",
+      "country": "HN",
+      "art": null
+    },
+    {
+      "slug": "hk",
+      "name": "Hong Kong SAR China",
+      "kind": "country",
+      "country": "HK",
+      "art": null
+    },
+    {
+      "slug": "hu",
+      "name": "Hungary",
+      "kind": "country",
+      "country": "HU",
+      "art": null
+    },
+    {
+      "slug": "is",
+      "name": "Iceland",
+      "kind": "country",
+      "country": "IS",
+      "art": null
+    },
+    {
+      "slug": "in",
+      "name": "India",
+      "kind": "country",
+      "country": "IN",
+      "art": null
+    },
+    {
+      "slug": "id",
+      "name": "Indonesia",
+      "kind": "country",
+      "country": "ID",
+      "art": null
+    },
+    {
+      "slug": "ir",
+      "name": "Iran",
+      "kind": "country",
+      "country": "IR",
+      "art": null
+    },
+    {
+      "slug": "iq",
+      "name": "Iraq",
+      "kind": "country",
+      "country": "IQ",
+      "art": null
+    },
+    {
+      "slug": "ie",
+      "name": "Ireland",
+      "kind": "country",
+      "country": "IE",
+      "art": null
+    },
+    {
+      "slug": "im",
+      "name": "Isle of Man",
+      "kind": "country",
+      "country": "IM",
+      "art": null
+    },
+    {
+      "slug": "il",
+      "name": "Israel",
+      "kind": "country",
+      "country": "IL",
+      "art": null
+    },
+    {
+      "slug": "it",
+      "name": "Italy",
+      "kind": "country",
+      "country": "IT",
+      "art": null
+    },
+    {
+      "slug": "jm",
+      "name": "Jamaica",
+      "kind": "country",
+      "country": "JM",
+      "art": null
+    },
+    {
+      "slug": "jp",
+      "name": "Japan",
+      "kind": "country",
+      "country": "JP",
+      "art": null
+    },
+    {
+      "slug": "je",
+      "name": "Jersey",
+      "kind": "country",
+      "country": "JE",
+      "art": null
+    },
+    {
+      "slug": "jo",
+      "name": "Jordan",
+      "kind": "country",
+      "country": "JO",
+      "art": null
+    },
+    {
+      "slug": "kz",
+      "name": "Kazakhstan",
+      "kind": "country",
+      "country": "KZ",
+      "art": null
+    },
+    {
+      "slug": "ke",
+      "name": "Kenya",
+      "kind": "country",
+      "country": "KE",
+      "art": null
+    },
+    {
+      "slug": "ki",
+      "name": "Kiribati",
+      "kind": "country",
+      "country": "KI",
+      "art": null
+    },
+    {
+      "slug": "xk",
+      "name": "Kosovo",
+      "kind": "country",
+      "country": "XK",
+      "art": null
+    },
+    {
+      "slug": "kw",
+      "name": "Kuwait",
+      "kind": "country",
+      "country": "KW",
+      "art": null
+    },
+    {
+      "slug": "kg",
+      "name": "Kyrgyzstan",
+      "kind": "country",
+      "country": "KG",
+      "art": null
+    },
+    {
+      "slug": "la",
+      "name": "Laos",
+      "kind": "country",
+      "country": "LA",
+      "art": null
+    },
+    {
+      "slug": "lv",
+      "name": "Latvia",
+      "kind": "country",
+      "country": "LV",
+      "art": null
+    },
+    {
+      "slug": "lb",
+      "name": "Lebanon",
+      "kind": "country",
+      "country": "LB",
+      "art": null
+    },
+    {
+      "slug": "ls",
+      "name": "Lesotho",
+      "kind": "country",
+      "country": "LS",
+      "art": null
+    },
+    {
+      "slug": "lr",
+      "name": "Liberia",
+      "kind": "country",
+      "country": "LR",
+      "art": null
+    },
+    {
+      "slug": "ly",
+      "name": "Libya",
+      "kind": "country",
+      "country": "LY",
+      "art": null
+    },
+    {
+      "slug": "li",
+      "name": "Liechtenstein",
+      "kind": "country",
+      "country": "LI",
+      "art": null
+    },
+    {
+      "slug": "lt",
+      "name": "Lithuania",
+      "kind": "country",
+      "country": "LT",
+      "art": null
+    },
+    {
+      "slug": "lu",
+      "name": "Luxembourg",
+      "kind": "country",
+      "country": "LU",
+      "art": null
+    },
+    {
+      "slug": "mo",
+      "name": "Macao SAR China",
+      "kind": "country",
+      "country": "MO",
+      "art": null
+    },
+    {
+      "slug": "mg",
+      "name": "Madagascar",
+      "kind": "country",
+      "country": "MG",
+      "art": null
+    },
+    {
+      "slug": "mw",
+      "name": "Malawi",
+      "kind": "country",
+      "country": "MW",
+      "art": null
+    },
+    {
+      "slug": "my",
+      "name": "Malaysia",
+      "kind": "country",
+      "country": "MY",
+      "art": null
+    },
+    {
+      "slug": "mv",
+      "name": "Maldives",
+      "kind": "country",
+      "country": "MV",
+      "art": null
+    },
+    {
+      "slug": "ml",
+      "name": "Mali",
+      "kind": "country",
+      "country": "ML",
+      "art": null
+    },
+    {
+      "slug": "mt",
+      "name": "Malta",
+      "kind": "country",
+      "country": "MT",
+      "art": null
+    },
+    {
+      "slug": "mh",
+      "name": "Marshall Islands",
+      "kind": "country",
+      "country": "MH",
+      "art": null
+    },
+    {
+      "slug": "mq",
+      "name": "Martinique",
+      "kind": "country",
+      "country": "MQ",
+      "art": null
+    },
+    {
+      "slug": "mr",
+      "name": "Mauritania",
+      "kind": "country",
+      "country": "MR",
+      "art": null
+    },
+    {
+      "slug": "mu",
+      "name": "Mauritius",
+      "kind": "country",
+      "country": "MU",
+      "art": null
+    },
+    {
+      "slug": "yt",
+      "name": "Mayotte",
+      "kind": "country",
+      "country": "YT",
+      "art": null
+    },
+    {
+      "slug": "mx",
+      "name": "Mexico",
+      "kind": "country",
+      "country": "MX",
+      "art": null
+    },
+    {
+      "slug": "fm",
+      "name": "Micronesia",
+      "kind": "country",
+      "country": "FM",
+      "art": null
+    },
+    {
+      "slug": "md",
+      "name": "Moldova",
+      "kind": "country",
+      "country": "MD",
+      "art": null
+    },
+    {
+      "slug": "mc",
+      "name": "Monaco",
+      "kind": "country",
+      "country": "MC",
+      "art": null
+    },
+    {
+      "slug": "mn",
+      "name": "Mongolia",
+      "kind": "country",
+      "country": "MN",
+      "art": null
+    },
+    {
+      "slug": "me",
+      "name": "Montenegro",
+      "kind": "country",
+      "country": "ME",
+      "art": null
+    },
+    {
+      "slug": "ms",
+      "name": "Montserrat",
+      "kind": "country",
+      "country": "MS",
+      "art": null
+    },
+    {
+      "slug": "ma",
+      "name": "Morocco",
+      "kind": "country",
+      "country": "MA",
+      "art": null
+    },
+    {
+      "slug": "mz",
+      "name": "Mozambique",
+      "kind": "country",
+      "country": "MZ",
+      "art": null
+    },
+    {
+      "slug": "mm",
+      "name": "Myanmar (Burma)",
+      "kind": "country",
+      "country": "MM",
+      "art": null
+    },
+    {
+      "slug": "na",
+      "name": "Namibia",
+      "kind": "country",
+      "country": "NA",
+      "art": null
+    },
+    {
+      "slug": "nr",
+      "name": "Nauru",
+      "kind": "country",
+      "country": "NR",
+      "art": null
+    },
+    {
+      "slug": "np",
+      "name": "Nepal",
+      "kind": "country",
+      "country": "NP",
+      "art": null
+    },
+    {
+      "slug": "nl",
+      "name": "Netherlands",
+      "kind": "country",
+      "country": "NL",
+      "art": null
+    },
+    {
+      "slug": "nc",
+      "name": "New Caledonia",
+      "kind": "country",
+      "country": "NC",
+      "art": null
+    },
+    {
+      "slug": "nz",
+      "name": "New Zealand",
+      "kind": "country",
+      "country": "NZ",
+      "art": null
+    },
+    {
+      "slug": "ni",
+      "name": "Nicaragua",
+      "kind": "country",
+      "country": "NI",
+      "art": null
+    },
+    {
+      "slug": "ne",
+      "name": "Niger",
+      "kind": "country",
+      "country": "NE",
+      "art": null
+    },
+    {
+      "slug": "ng",
+      "name": "Nigeria",
+      "kind": "country",
+      "country": "NG",
+      "art": null
+    },
+    {
+      "slug": "nu",
+      "name": "Niue",
+      "kind": "country",
+      "country": "NU",
+      "art": null
+    },
+    {
+      "slug": "nf",
+      "name": "Norfolk Island",
+      "kind": "country",
+      "country": "NF",
+      "art": null
+    },
+    {
+      "slug": "kp",
+      "name": "North Korea",
+      "kind": "country",
+      "country": "KP",
+      "art": null
+    },
+    {
+      "slug": "mk",
+      "name": "North Macedonia",
+      "kind": "country",
+      "country": "MK",
+      "art": null
+    },
+    {
+      "slug": "mp",
+      "name": "Northern Mariana Islands",
+      "kind": "country",
+      "country": "MP",
+      "art": null
+    },
+    {
+      "slug": "no",
+      "name": "Norway",
+      "kind": "country",
+      "country": "NO",
+      "art": null
+    },
+    {
+      "slug": "om",
+      "name": "Oman",
+      "kind": "country",
+      "country": "OM",
+      "art": null
+    },
+    {
+      "slug": "pk",
+      "name": "Pakistan",
+      "kind": "country",
+      "country": "PK",
+      "art": null
+    },
+    {
+      "slug": "pw",
+      "name": "Palau",
+      "kind": "country",
+      "country": "PW",
+      "art": null
+    },
+    {
+      "slug": "ps",
+      "name": "Palestinian Territories",
+      "kind": "country",
+      "country": "PS",
+      "art": null
+    },
+    {
+      "slug": "pa",
+      "name": "Panama",
+      "kind": "country",
+      "country": "PA",
+      "art": null
+    },
+    {
+      "slug": "pg",
+      "name": "Papua New Guinea",
+      "kind": "country",
+      "country": "PG",
+      "art": null
+    },
+    {
+      "slug": "py",
+      "name": "Paraguay",
+      "kind": "country",
+      "country": "PY",
+      "art": null
+    },
+    {
+      "slug": "pe",
+      "name": "Peru",
+      "kind": "country",
+      "country": "PE",
+      "art": null
+    },
+    {
+      "slug": "ph",
+      "name": "Philippines",
+      "kind": "country",
+      "country": "PH",
+      "art": null
+    },
+    {
+      "slug": "pn",
+      "name": "Pitcairn Islands",
+      "kind": "country",
+      "country": "PN",
+      "art": null
+    },
+    {
+      "slug": "pl",
+      "name": "Poland",
+      "kind": "country",
+      "country": "PL",
+      "art": null
+    },
+    {
+      "slug": "pt",
+      "name": "Portugal",
+      "kind": "country",
+      "country": "PT",
+      "art": null
+    },
+    {
+      "slug": "pr",
+      "name": "Puerto Rico",
+      "kind": "country",
+      "country": "PR",
+      "art": null
+    },
+    {
+      "slug": "qa",
+      "name": "Qatar",
+      "kind": "country",
+      "country": "QA",
+      "art": null
+    },
+    {
+      "slug": "re",
+      "name": "Réunion",
+      "kind": "country",
+      "country": "RE",
+      "art": null
+    },
+    {
+      "slug": "ro",
+      "name": "Romania",
+      "kind": "country",
+      "country": "RO",
+      "art": null
+    },
+    {
+      "slug": "ru",
+      "name": "Russia",
+      "kind": "country",
+      "country": "RU",
+      "art": null
+    },
+    {
+      "slug": "rw",
+      "name": "Rwanda",
+      "kind": "country",
+      "country": "RW",
+      "art": null
+    },
+    {
+      "slug": "ws",
+      "name": "Samoa",
+      "kind": "country",
+      "country": "WS",
+      "art": null
+    },
+    {
+      "slug": "sm",
+      "name": "San Marino",
+      "kind": "country",
+      "country": "SM",
+      "art": null
+    },
+    {
+      "slug": "st",
+      "name": "São Tomé & Príncipe",
+      "kind": "country",
+      "country": "ST",
+      "art": null
+    },
+    {
+      "slug": "sa",
+      "name": "Saudi Arabia",
+      "kind": "country",
+      "country": "SA",
+      "art": null
+    },
+    {
+      "slug": "sn",
+      "name": "Senegal",
+      "kind": "country",
+      "country": "SN",
+      "art": null
+    },
+    {
+      "slug": "rs",
+      "name": "Serbia",
+      "kind": "country",
+      "country": "RS",
+      "art": null
+    },
+    {
+      "slug": "sc",
+      "name": "Seychelles",
+      "kind": "country",
+      "country": "SC",
+      "art": null
+    },
+    {
+      "slug": "sl",
+      "name": "Sierra Leone",
+      "kind": "country",
+      "country": "SL",
+      "art": null
+    },
+    {
+      "slug": "sg",
+      "name": "Singapore",
+      "kind": "country",
+      "country": "SG",
+      "art": null
+    },
+    {
+      "slug": "sx",
+      "name": "Sint Maarten",
+      "kind": "country",
+      "country": "SX",
+      "art": null
+    },
+    {
+      "slug": "sk",
+      "name": "Slovakia",
+      "kind": "country",
+      "country": "SK",
+      "art": null
+    },
+    {
+      "slug": "si",
+      "name": "Slovenia",
+      "kind": "country",
+      "country": "SI",
+      "art": null
+    },
+    {
+      "slug": "sb",
+      "name": "Solomon Islands",
+      "kind": "country",
+      "country": "SB",
+      "art": null
+    },
+    {
+      "slug": "so",
+      "name": "Somalia",
+      "kind": "country",
+      "country": "SO",
+      "art": null
+    },
+    {
+      "slug": "za",
+      "name": "South Africa",
+      "kind": "country",
+      "country": "ZA",
+      "art": null
+    },
+    {
+      "slug": "gs",
+      "name": "South Georgia & South Sandwich Islands",
+      "kind": "country",
+      "country": "GS",
+      "art": null
+    },
+    {
+      "slug": "kr",
+      "name": "South Korea",
+      "kind": "country",
+      "country": "KR",
+      "art": null
+    },
+    {
+      "slug": "ss",
+      "name": "South Sudan",
+      "kind": "country",
+      "country": "SS",
+      "art": null
+    },
+    {
+      "slug": "es",
+      "name": "Spain",
+      "kind": "country",
+      "country": "ES",
+      "art": null
+    },
+    {
+      "slug": "lk",
+      "name": "Sri Lanka",
+      "kind": "country",
+      "country": "LK",
+      "art": null
+    },
+    {
+      "slug": "bl",
+      "name": "St. Barthélemy",
+      "kind": "country",
+      "country": "BL",
+      "art": null
+    },
+    {
+      "slug": "sh",
+      "name": "St. Helena",
+      "kind": "country",
+      "country": "SH",
+      "art": null
+    },
+    {
+      "slug": "kn",
+      "name": "St. Kitts & Nevis",
+      "kind": "country",
+      "country": "KN",
+      "art": null
+    },
+    {
+      "slug": "lc",
+      "name": "St. Lucia",
+      "kind": "country",
+      "country": "LC",
+      "art": null
+    },
+    {
+      "slug": "mf",
+      "name": "St. Martin",
+      "kind": "country",
+      "country": "MF",
+      "art": null
+    },
+    {
+      "slug": "pm",
+      "name": "St. Pierre & Miquelon",
+      "kind": "country",
+      "country": "PM",
+      "art": null
+    },
+    {
+      "slug": "vc",
+      "name": "St. Vincent & Grenadines",
+      "kind": "country",
+      "country": "VC",
+      "art": null
+    },
+    {
+      "slug": "sd",
+      "name": "Sudan",
+      "kind": "country",
+      "country": "SD",
+      "art": null
+    },
+    {
+      "slug": "sr",
+      "name": "Suriname",
+      "kind": "country",
+      "country": "SR",
+      "art": null
+    },
+    {
+      "slug": "sj",
+      "name": "Svalbard & Jan Mayen",
+      "kind": "country",
+      "country": "SJ",
+      "art": null
+    },
+    {
+      "slug": "se",
+      "name": "Sweden",
+      "kind": "country",
+      "country": "SE",
+      "art": null
+    },
+    {
+      "slug": "ch",
+      "name": "Switzerland",
+      "kind": "country",
+      "country": "CH",
+      "art": null
+    },
+    {
+      "slug": "sy",
+      "name": "Syria",
+      "kind": "country",
+      "country": "SY",
+      "art": null
+    },
+    {
+      "slug": "tw",
+      "name": "Taiwan",
+      "kind": "country",
+      "country": "TW",
+      "art": null
+    },
+    {
+      "slug": "tj",
+      "name": "Tajikistan",
+      "kind": "country",
+      "country": "TJ",
+      "art": null
+    },
+    {
+      "slug": "tz",
+      "name": "Tanzania",
+      "kind": "country",
+      "country": "TZ",
+      "art": null
+    },
+    {
+      "slug": "th",
+      "name": "Thailand",
+      "kind": "country",
+      "country": "TH",
+      "art": null
+    },
+    {
+      "slug": "tl",
+      "name": "Timor-Leste",
+      "kind": "country",
+      "country": "TL",
+      "art": null
+    },
+    {
+      "slug": "tg",
+      "name": "Togo",
+      "kind": "country",
+      "country": "TG",
+      "art": null
+    },
+    {
+      "slug": "tk",
+      "name": "Tokelau",
+      "kind": "country",
+      "country": "TK",
+      "art": null
+    },
+    {
+      "slug": "to",
+      "name": "Tonga",
+      "kind": "country",
+      "country": "TO",
+      "art": null
+    },
+    {
+      "slug": "tt",
+      "name": "Trinidad & Tobago",
+      "kind": "country",
+      "country": "TT",
+      "art": null
+    },
+    {
+      "slug": "tn",
+      "name": "Tunisia",
+      "kind": "country",
+      "country": "TN",
+      "art": null
+    },
+    {
+      "slug": "tr",
+      "name": "Türkiye",
+      "kind": "country",
+      "country": "TR",
+      "art": null
+    },
+    {
+      "slug": "tm",
+      "name": "Turkmenistan",
+      "kind": "country",
+      "country": "TM",
+      "art": null
+    },
+    {
+      "slug": "tc",
+      "name": "Turks & Caicos Islands",
+      "kind": "country",
+      "country": "TC",
+      "art": null
+    },
+    {
+      "slug": "tv",
+      "name": "Tuvalu",
+      "kind": "country",
+      "country": "TV",
+      "art": null
+    },
+    {
+      "slug": "um",
+      "name": "U.S. Outlying Islands",
+      "kind": "country",
+      "country": "UM",
+      "art": null
+    },
+    {
+      "slug": "vi",
+      "name": "U.S. Virgin Islands",
+      "kind": "country",
+      "country": "VI",
+      "art": null
+    },
+    {
+      "slug": "ug",
+      "name": "Uganda",
+      "kind": "country",
+      "country": "UG",
+      "art": null
+    },
+    {
+      "slug": "ua",
+      "name": "Ukraine",
+      "kind": "country",
+      "country": "UA",
+      "art": null
+    },
+    {
+      "slug": "ae",
+      "name": "United Arab Emirates",
+      "kind": "country",
+      "country": "AE",
+      "art": null
+    },
+    {
+      "slug": "gb",
+      "name": "United Kingdom",
+      "kind": "country",
+      "country": "GB",
+      "art": null
+    },
+    {
+      "slug": "uy",
+      "name": "Uruguay",
+      "kind": "country",
+      "country": "UY",
+      "art": null
+    },
+    {
+      "slug": "uz",
+      "name": "Uzbekistan",
+      "kind": "country",
+      "country": "UZ",
+      "art": null
+    },
+    {
+      "slug": "vu",
+      "name": "Vanuatu",
+      "kind": "country",
+      "country": "VU",
+      "art": null
+    },
+    {
+      "slug": "va",
+      "name": "Vatican City",
+      "kind": "country",
+      "country": "VA",
+      "art": null
+    },
+    {
+      "slug": "ve",
+      "name": "Venezuela",
+      "kind": "country",
+      "country": "VE",
+      "art": null
+    },
+    {
+      "slug": "vn",
+      "name": "Vietnam",
+      "kind": "country",
+      "country": "VN",
+      "art": null
+    },
+    {
+      "slug": "wf",
+      "name": "Wallis & Futuna",
+      "kind": "country",
+      "country": "WF",
+      "art": null
+    },
+    {
+      "slug": "eh",
+      "name": "Western Sahara",
+      "kind": "country",
+      "country": "EH",
+      "art": null
+    },
+    {
+      "slug": "ye",
+      "name": "Yemen",
+      "kind": "country",
+      "country": "YE",
+      "art": null
+    },
+    {
+      "slug": "zm",
+      "name": "Zambia",
+      "kind": "country",
+      "country": "ZM",
+      "art": null
+    },
+    {
+      "slug": "zw",
+      "name": "Zimbabwe",
+      "kind": "country",
+      "country": "ZW",
+      "art": null
+    }
+  ]
+}

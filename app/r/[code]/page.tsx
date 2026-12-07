@@ -74,6 +74,8 @@ export default async function RipplePage({ params }: Props) {
   const rootNumber =
     card?.number ?? (journey?.rootNumber != null ? pad(journey.rootNumber) : null);
   const moments = journey?.moments ?? [];
+  // Self-made cards come after the first fifty; their batch is named after their place.
+  const isGenesis = batchName === GENESIS_BATCH.name;
 
   return (
     <main className="rp-page">
@@ -107,10 +109,14 @@ export default async function RipplePage({ params }: Props) {
           <ol className="rp-journey">
             <li className="rp-stop">
               <p className="rp-stop-where">
-                Released in {place} · {released}
+                {isGenesis ? "Released in" : "Started in"} {place} · {released}
               </p>
               <p className="rp-stop-meta">
-                {rootNumber ? `Ripple #${rootNumber} · one of the first fifty` : "One of the first fifty"}
+                {isGenesis
+                  ? rootNumber
+                    ? `Ripple #${rootNumber} · one of the first fifty`
+                    : "One of the first fifty"
+                  : `Ripple #${rootNumber ?? "—"}`}
               </p>
             </li>
             {moments.map((m) => (

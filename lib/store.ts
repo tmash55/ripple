@@ -67,6 +67,37 @@ export type FunnelEvent = {
   sessionHash: string | null;
 };
 
+/** What the make page offers: every place, and the approved messages only. */
+export type CardLibrary = {
+  places: Array<{ slug: string; name: string; kind: "us-state" | "country" }>;
+  messages: Array<{ id: string; text: string }>;
+};
+
+export type NewCards = {
+  place: string;
+  town: string | null;
+  /** null = "Surprise me": each card gets its own random approved message. */
+  messageId: string | null;
+  count: number;
+  art: "place" | "general";
+  sessionHash: string | null;
+};
+
+/** One "Make my cards" press, read back for its print sheet. */
+export type MadeBatch = {
+  id: string;
+  /** "Ankeny, Iowa" or "Iowa" — what the card says it started in. */
+  place: string;
+  releasedOn: string;
+  cards: Array<{
+    code: string;
+    number: number;
+    message: string;
+    originPlace: string;
+    art: "place" | "general";
+  }>;
+};
+
 export interface RippleStore {
   /** The ripple and its approved stories, or null if the code doesn't exist. */
   getJourney(code: string): Promise<Journey | null>;
@@ -81,6 +112,12 @@ export interface RippleStore {
   reach(momentId: string | null, linkCode: string | null): Promise<ReachCounts | null>;
   /** A note to the people who run Ripple (removal requests, problems). Private. */
   sendMessage(input: ContactMessage): Promise<void>;
+  /** Places and approved messages for the make page. */
+  cardLibrary(): Promise<CardLibrary>;
+  /** Mints one permanent code per card and returns the batch id. Throws a readable message. */
+  makeRipples(input: NewCards): Promise<string>;
+  /** The cards of one batch, or null if the id is unknown. */
+  batchCards(batchId: string): Promise<MadeBatch | null>;
   /** Best-effort; must never throw into the page. */
   logEvent(event: FunnelEvent): Promise<void>;
 }
@@ -99,6 +136,16 @@ export function hashSession(ip: string | null, userAgent: string | null): string
     .update(`${salt}|${day}|${ip}|${userAgent ?? ""}`)
     .digest("hex")
     .slice(0, 32);
+}
+
+/** A failure whose message is safe to show to a person when `forPeople` is true. */
+export class StoreError extends Error {
+  constructor(
+    message: string,
+    readonly forPeople: boolean,
+  ) {
+    super(message);
+  }
 }
 
 class SupabaseStore implements RippleStore {
@@ -123,7 +170,16 @@ class SupabaseStore implements RippleStore {
       body: JSON.stringify(body),
       cache: "no-store",
     });
-    if (!res.ok) throw new Error(`${fn} failed: ${res.status}`);
+    if (!res.ok) {
+      // Exceptions raised on purpose in the database (P0001) carry a sentence
+      // meant for people; anything else stays a generic failure.
+      let reason: string | null = null;
+      try {
+        const err = (await res.json()) as { code?: string; message?: string };
+        if (err.code === "P0001" && err.message) reason = err.message;
+      } catch {}
+      throw new StoreError(reason ?? `${fn} failed: ${res.status}`, reason !== null);
+    }
     const text = await res.text();
     return (text ? JSON.parse(text) : null) as T;
   }
@@ -215,6 +271,52 @@ class SupabaseStore implements RippleStore {
       p_reply_to: input.replyTo,
       p_code: input.code,
     });
+  }
+
+  async cardLibrary(): Promise<CardLibrary> {
+    const lib = await this.rpc<CardLibrary | null>("card_library", {});
+    return lib ?? { places: [], messages: [] };
+  }
+
+  async makeRipples(input: NewCards): Promise<string> {
+    const id = await this.rpc<string>("make_ripples", {
+      p_place: input.place,
+      p_town: input.town,
+      p_message_id: input.messageId,
+      p_count: input.count,
+      p_art: input.art,
+      p_session: input.sessionHash,
+    });
+    if (typeof id !== "string") throw new Error("make_ripples returned no batch");
+    return id;
+  }
+
+  async batchCards(batchId: string): Promise<MadeBatch | null> {
+    const b = await this.rpc<{
+      id: string;
+      place: string;
+      released_on: string;
+      cards: Array<{
+        code: string;
+        number: number;
+        message: string;
+        origin_place: string;
+        art: "place" | "general";
+      }>;
+    } | null>("batch_cards", { p_batch: batchId });
+    if (!b) return null;
+    return {
+      id: b.id,
+      place: b.place,
+      releasedOn: b.released_on,
+      cards: b.cards.map((c) => ({
+        code: c.code,
+        number: c.number,
+        message: c.message,
+        originPlace: c.origin_place,
+        art: c.art,
+      })),
+    };
   }
 
   async logEvent(event: FunnelEvent): Promise<void> {
