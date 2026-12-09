@@ -1,6 +1,5 @@
-/* Print sheets for self-made cards (/make/[batch]).
-   Fold-over: 2 per sheet, each 7 × 5 in flat → 3.5 × 5 in folded (fits a 5 × 7 pouch).
-   Flat: 4 per sheet, about 3.6 × 4.9 in, the GENESIS size. */
+/* Print sheets for self-made cards (/make/[batch]). Every card is credit-card
+   size (CR80, 3.375 × 2.125 in). See the format notes in page.tsx. */
 .mc-root{background:#ededed;min-height:100vh;padding-bottom:40px;color:#141414;
   --sheet-w:8.5in;--sheet-h:11in}
 .mc-a4{--sheet-w:210mm;--sheet-h:297mm}
@@ -19,47 +18,53 @@
 .mc-btn{background:#141414;color:#fff;border:none;border-radius:999px;padding:12px 20px;font-family:inherit;font-weight:456;font-size:14px;cursor:pointer}
 .mc-link{text-align:center;font-size:13px;color:#141414;font-weight:456;text-underline-offset:3px;padding:6px}
 
+.mc-root *,.mc-root *::before,.mc-root *::after{box-sizing:border-box}
 .mc-sheet{position:relative;width:var(--sheet-w);height:var(--sheet-h);margin:24px auto 0;background:#fff;overflow:hidden;
-  box-shadow:0 8px 40px #0000001a;display:grid;justify-content:center;align-content:start}
-.mc-sheet-fold{grid-template-columns:7in;grid-auto-rows:5in;row-gap:.15in;padding-top:.3in}
-.mc-sheet-flat{grid-template-columns:3.6in 3.6in;grid-auto-rows:4.9in;gap:.2in;padding-top:.4in}
-.mc-sheet-foot{position:absolute;left:.4in;right:.4in;bottom:.22in;display:flex;align-items:center;gap:10px;
+  box-shadow:0 8px 40px #0000001a;padding-top:.55in}
+.mc-grid{display:grid;justify-content:center}
+.mc-sheet-home .mc-grid{grid-template-columns:6.75in;grid-auto-rows:2.125in;row-gap:.32in}
+.mc-sheet-fronts .mc-grid,.mc-sheet-backs .mc-grid{grid-template-columns:repeat(2,3.375in);grid-auto-rows:2.125in;gap:.25in}
+/* Backs are mirrored left↔right so each one lands behind its front when the
+   paper is flipped on its long edge. Rows stay put. */
+.mc-sheet-backs .mc-grid{direction:rtl}
+.mc-sheet-backs .mc-grid>*{direction:ltr}
+.mc-sheet-foot{position:absolute;left:.5in;right:.5in;bottom:.3in;display:flex;align-items:center;gap:10px;
   font-size:8px;letter-spacing:.14em;text-transform:uppercase;font-weight:456;color:#adadad}
 .mc-inch{display:block;width:1in;height:.12in;border:1px solid #adadad;border-top:none}
 
-/* shared card type */
-.mc-reason{font-size:8px;letter-spacing:.2em;text-transform:uppercase;font-weight:456;color:#c2704a}
-.mc-message{font-size:17px;line-height:23px;letter-spacing:-.1px;font-weight:652;color:#141414;text-wrap:balance;overflow-wrap:anywhere}
-.mc-forward{font-size:9.5px;line-height:13.5px;font-weight:300;max-width:2.8in;text-wrap:pretty}
-.mc-qr{display:block;width:1.35in;height:1.35in;flex:none}
-.mc-pass{font-size:10.5px;line-height:14px;font-weight:456;text-wrap:balance}
-.mc-nopress{margin-top:2px;font-size:8.5px;line-height:12px;font-weight:300;color:#717171}
-.mc-url{font-size:10px;line-height:13px;letter-spacing:.03em;font-weight:456;overflow-wrap:anywhere}
-.mc-url b{font-weight:652;letter-spacing:.08em}
-.mc-origin{font-size:9px;line-height:12px;font-weight:456;color:#5d7050}
-.mc-foot{font-size:7.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:456;color:#5d7050}
-.mc-brand{display:flex;align-items:center;gap:5px}
-.mc-brand svg{width:.24in;height:.24in}
-.mc-brand span{font-size:10px;letter-spacing:.22em;font-weight:652;color:#5d7050}
-.mc-art-img{display:block;object-fit:cover;border-radius:10px}
-.mc-art-rings{display:grid;place-items:center;background:#fdfbf6;border-radius:10px}
-.mc-art-rings svg{width:42%;height:auto}
+/* ── one card face: credit-card size, landscape ───────────────────────── */
+.mc-face{width:3.375in;height:2.125in;padding:.13in;display:flex;gap:.12in;background:#fff;overflow:hidden;position:relative}
+.mc-cut{border-radius:.125in;outline:1px dashed #bdbdbd;outline-offset:0}
+.mc-fold{display:flex;border:1px dashed #bdbdbd;border-radius:.125in;overflow:hidden}
+.mc-fold .mc-front{border-right:1px dotted #9a9a9a}
 
-/* fold-over */
-.mc-fold{display:grid;grid-template-columns:1fr 1fr;border:1.5px dashed #adadad;border-radius:14px;overflow:hidden;background:#fff}
-.mc-panel{display:flex;flex-direction:column;align-items:center;text-align:center;padding:.22in .24in .18in;min-width:0}
-.mc-front{border-right:1.5px dotted #c9c9c9;gap:.14in}
-.mc-front .mc-art{width:100%;height:2.55in}
-.mc-front .mc-message{flex:1;display:flex;align-items:center}
-.mc-back{justify-content:space-between}
-.mc-back .mc-forward{margin-top:-.02in}
+.mc-art{flex:none;width:1.2in;height:100%;border-radius:.07in}
+.mc-art-img{display:block;object-fit:cover}
+.mc-art-rings{display:grid;place-items:center;background:#fdfbf6}
+.mc-art-rings svg{width:62%;height:auto}
+.mc-front-text{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+.mc-message{flex:1;display:flex;align-items:center;font-size:12.5px;line-height:16px;letter-spacing:-.1px;font-weight:652;color:#141414;
+  text-wrap:balance;overflow-wrap:anywhere}
+.mc-msg-m{font-size:11px;line-height:14.5px}
+.mc-msg-s{font-size:9.5px;line-height:12.5px}
+.mc-brand{display:flex;align-items:center;gap:4px}
+.mc-brand svg{width:.17in;height:.17in}
+.mc-brand span{font-size:7.5px;letter-spacing:.22em;font-weight:652;color:#5d7050}
 
-/* flat */
-.mc-flat{border:1.5px dashed #adadad;border-radius:14px;padding:.18in .22in .14in;display:flex;flex-direction:column;align-items:center;text-align:center;gap:.07in;overflow:hidden}
-.mc-flat-art{width:100%;height:1.05in}
-.mc-flat-message{flex:1;display:flex;align-items:center;font-size:16px;line-height:21px}
-.mc-flat-scan{display:flex;align-items:center;gap:.12in;text-align:left;width:100%}
-.mc-flat-qr{width:1.2in;height:1.2in}
+.mc-back{align-items:center}
+/* 1.3in including the quiet zone → the code itself prints about 1in wide. */
+.mc-qr{display:block;width:1.3in;height:1.3in;flex:none}
+.mc-back-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:.055in}
+.mc-reason{font-size:6.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:456;color:#c2704a}
+.mc-pass{font-size:9px;line-height:12px;font-weight:456;color:#141414;text-wrap:pretty}
+.mc-url{font-size:8px;line-height:10px;letter-spacing:.02em;font-weight:456;color:#141414;overflow-wrap:anywhere}
+.mc-url b{font-weight:652;letter-spacing:.06em}
+.mc-origin{font-size:7.5px;line-height:10px;font-weight:456;color:#5d7050}
+.mc-foot{font-size:6.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:456;color:#5d7050}
+
+/* ── card printer: one face per page, exactly card size ───────────────── */
+.mc-cardpage{width:3.375in;height:2.125in;margin:20px auto 0;background:#fff;border-radius:.125in;overflow:hidden;box-shadow:0 6px 24px #0000001f}
+.mc-cardpage .mc-face{padding:.15in}
 
 /* low ink: no watercolor, no fills, grey hairlines */
 .mc-ink-low .mc-art-rings{background:#fff;border:1px solid #e1e1e1}
@@ -78,14 +83,16 @@
   .mc-root{background:#fff;min-height:0;padding:0}
   .mc-toolbar,.mc-list{display:none}
   .mc-sheet{margin:0;box-shadow:none}
-  .mc-sheet-break{break-after:page;page-break-after:always}
-  .mc-fold,.mc-flat,.mc-qr,.mc-art-img,.mc-art-rings{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .mc-cardpage{margin:0;box-shadow:none;border-radius:0}
+  .mc-break{break-after:page;page-break-after:always}
+  .mc-face,.mc-qr,.mc-art-img,.mc-art-rings{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 @media screen and (max-width:900px){
   .mc-toolbar{flex-direction:column;align-items:stretch;gap:12px;padding:14px 16px}
   .mc-tb-actions{flex-direction:row}
   .mc-btn{flex:1;min-height:44px}
   .mc-sheet{zoom:.85;margin-top:14px}
+  .mc-cardpage{zoom:1.6}
   .mc-list{margin:20px 12px 0}
 }
 @media screen and (max-width:740px){.mc-sheet{zoom:.7}}

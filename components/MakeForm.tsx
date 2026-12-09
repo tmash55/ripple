@@ -132,7 +132,7 @@ export default function MakeForm({
       <button type="submit" className="btn btn-primary rp-submit" disabled={pending}>
         {pending ? "Making your cards…" : count === 1 ? "Make my card" : `Make my ${count} cards`}
       </button>
-      <p className="rp-hint mk-after">Next you’ll choose how to print them: a fold-over card or a flat one, in color or low ink.</p>
+      <p className="rp-hint mk-after">Every card is credit-card size. Next you’ll choose how to print: laminate at home, a two-sided sheet, or a card printer for heavy-duty recycled cards.</p>
     </form>
   );
 }
